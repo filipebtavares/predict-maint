@@ -1,0 +1,40 @@
+{
+  "labels": [
+    0,
+    1
+  ],
+  "rows": "actual",
+  "columns": "predicted",
+  "matrices": {
+    "KNN": [
+      [
+        1916,
+        16
+      ],
+      [
+        42,
+        26
+      ]
+    ],
+    "Decision Tree": [
+      [
+        1921,
+        11
+      ],
+      [
+        18,
+        50
+      ]
+    ],
+    "Random Forest": [
+      [
+        1914,
+        18
+      ],
+      [
+        23,
+        45
+      ]
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "best_parameters": {
+    "knn": {
+      "metric": "euclidean",
+      "n_neighbors": 3,
+      "weights": "distance"
+    },
+    "decision_tree": {
+      "class_weight": null,
+      "max_depth": 10,
+      "min_samples_leaf": 5
+    },
+    "random_forest": {
+      "class_weight": "balanced",
+      "max_depth": null,
+      "n_estimators": 200
+    }
+  },
+  "dataset_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "features": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "training_records": 8000,
+  "training_failures": 271,
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified": true
+  },
+  "cv": {
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "stratified": true
+  },
+  "scoring": [
+    "accuracy",
+    "precision",
+    "recall",
+    "f1",
+    "roc_auc"
+  ],
+  "refit": "f1",
+  "positive_class": 1,
+  "return_train_score": true,
+  "grid_jobs": 2,
+  "parallel_backend": "threading",
+  "combinations": {
+    "knn": 12,
+    "decision_tree": 16,
+    "random_forest": 12
+  },
+  "python": "3.12.2",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2"
+  }
+}

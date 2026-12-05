@@ -1,0 +1,6 @@
+# Preserve the bytes used by the dataset integrity check and the saved experiments.
+/data/raw/*.csv -text
+/reports/**/*.csv -text
+/reports/**/*.json -text
+/notebooks/*.ipynb -text
+*.joblib binary
