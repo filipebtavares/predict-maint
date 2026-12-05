@@ -104,7 +104,7 @@ Os testes verificam pré-processamento, treinamento em amostras pequenas, reprod
 
 ## Reprodução dos notebooks
 
-Os três notebooks foram executados e podem ser consultados no Jupyter, iniciado com `..venv\Scripts\python.exe -m notebook`. Para reproduzir os experimentos, execute na ordem abaixo em uma cópia de trabalho, pois os comandos atualizam os notebooks, relatórios e gráficos. O segundo comando também treina e grava os pipelines novamente. A interface e a suíte de testes funcionam com os artefatos incluídos na entrega.
+Os três notebooks foram executados e podem ser consultados no Jupyter, iniciado com `.\.venv\Scripts\python.exe -m notebook`. Para reproduzir os experimentos, execute na ordem abaixo em uma cópia de trabalho, pois os comandos atualizam os notebooks, relatórios e gráficos. O segundo comando também treina e grava os pipelines novamente. A interface e a suíte de testes funcionam com os artefatos incluídos na entrega.
 
 ```powershell
 .\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --inplace notebooks/01_exploratory_analysis.ipynb
